@@ -34,7 +34,7 @@ Step six: once a iddata file have been created, import it to System Identificati
 
 Step seven: Once you obtained a satisfactory model, import it to Control System designer. Select "PID tuning" in "Tuning methods". The controller type for this specific system is a PD system. (integral gain is excluded as system is balanced at its target angle of 0 degrees). Change "Response time" and "Transient behaviour" until you achieved desired results based on the graph "Root locus editor for Looptransfer_C" and "Step response" graph.
 
-Step eight: Extract the PD vales from step seven, open "...\saves\MYSSP I2-b\computercraft\computer\2", open "MYSSPdrone.lua" and copy your PD values into "MYSSPdrone.lua". You can now go back into Minecraft, and type "MYSSPdrone" into computer 2. If necessary, you can type "SystemOutputTest" into computer 1 to record the system behaviour.
+Step eight: Extract the PD vales from step seven, open "...\saves\MYSSP I2-b\computercraft\computer\2", open "MYSSPdrone.lua" and copy your PD values into "MYSSPdrone.lua". This can be done by modifying your 𝐾𝑝, 𝐾𝑖 and 𝐾𝑑 in line 14 to 16 of "MYSSPdrone.lua". You can now go back into Minecraft, and type "MYSSPdrone" into computer 2. If necessary, you can type "SystemOutputTest" into computer 1 to record the system behaviour.
 
 Step nine: with the "log.txt" file now containing the behaviour of your system in Minecraft, copy it into MATLAB and run "MATLAB SystemOutputPlotter.txt" to plot a graph of the system's angle over time. Rename line 10 to the actual file name you have copied over.
 
