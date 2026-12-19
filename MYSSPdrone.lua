@@ -15,14 +15,19 @@ local Kp = 0
 local Kd = 0
 local Ki = 0
 
---DO NOT TOUCH ANYTHING BELOW HERE, UNLESS YOU UNDERSTAND WHAT IT IS DOING.
-
 while true do
  local pitch, roll = table.unpack(gimbal.getAngles())
-
+ --pitch = -pitch
+ --roll = -roll
+ --the two lines above are used depending on the direction your system is facing. Facing outwards the white woll section, if system is pointng:
+	--West doesnt need any correction
+	--East need to enable the pitch sign change code. 
+	--south doesnt need any correction
+	--North need to enable the roll sign change code.
+	
  local reference = 0
  
- local newError = reference - roll
+ local newError = reference - pitch --depending on setup, it can be either pitch or roll, but if using the provided Minecraft file in Github, use pitch.
  
 	local point = (newError) * Kp
 
