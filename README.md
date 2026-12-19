@@ -32,10 +32,14 @@ Step five: Inside MATLAB, run "MATLAB data processes.txt", make sure edit line 2
 
 Step six: once a iddata file have been created, import it to System Identification Toolbox. Use "Transfer function model" and change the number of "poles" or "zeros" to find a best fit. Ideally, both values should only be in the range of 0-4, avoid the number of "zeros" being greater than the number of "poles". Model should be calculated using continuous timesteps.
 
-Step seven: Once you obtained a satisfactory model, import it to Control System designer. Select "PID tuning" in "Tuning methods". The feedback summing-junction sign in Matlab control system designer can either be + or -, which is dependent on your systems orientation, as shown below:
+Step seven: Once you obtained a satisfactory model, import it to Control System designer. Select "PID tuning" in "Tuning methods". The feedback summing-junction sign in Matlab control system designer can either be + or -, which is dependent on your systems orientation, as shown here:
+
 West = + 
+
 East = - 
+
 South = + 
+
 North = -
 
 The controller type for this specific system is a PD system. (integral gain is excluded as system is balanced at its target angle of 0 degrees). Change "Response time" and "Transient behaviour" until you achieved desired results based on the graph "Root locus editor for Looptransfer_C" and "Step response" graph.
