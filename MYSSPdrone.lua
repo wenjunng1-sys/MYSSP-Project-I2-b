@@ -11,14 +11,13 @@ local lasttarget = 0
 local Oldtime = 0
 
 --This is where you enter your PID values.
-local Kp = 2.2
-local Kd = 2.8
+local Kp = 0
+local Kd = 0
 local Ki = 0
 
 --DO NOT TOUCH ANYTHING BELOW HERE, UNLESS YOU UNDERSTAND WHAT IT IS DOING.
 
 while true do
--- local Newtime = os.epoch('utc')
  local pitch, roll = table.unpack(gimbal.getAngles())
 
  local reference = 0
