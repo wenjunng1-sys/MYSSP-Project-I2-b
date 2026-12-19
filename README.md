@@ -30,9 +30,15 @@ Step four: once the program in Step three has finished, go to "...\saves\MYSSP I
 
 Step five: Inside MATLAB, run "MATLAB data processes.txt", make sure edit line 28 with the actual name of the file you copied over containing the system's data.
 
-Step six: once a iddata file have been created, import it to System Identification Toolbox. Use "Transfer function model" and change the number of "poles" or "zeros" to find a best fit. Ideally, both values should only be in the range of 0-4, avoid the number of "zeros" being greater than the number of "poles". Model should be calculated using discrete timesteps of 0.05s instead of continuous.
+Step six: once a iddata file have been created, import it to System Identification Toolbox. Use "Transfer function model" and change the number of "poles" or "zeros" to find a best fit. Ideally, both values should only be in the range of 0-4, avoid the number of "zeros" being greater than the number of "poles". Model should be calculated using continuous timesteps.
 
-Step seven: Once you obtained a satisfactory model, import it to Control System designer. Select "PID tuning" in "Tuning methods". The controller type for this specific system is a PD system. (integral gain is excluded as system is balanced at its target angle of 0 degrees). Change "Response time" and "Transient behaviour" until you achieved desired results based on the graph "Root locus editor for Looptransfer_C" and "Step response" graph.
+Step seven: Once you obtained a satisfactory model, import it to Control System designer. Select "PID tuning" in "Tuning methods". The feedback summing-junction sign in Matlab control system designer can either be + or -, which is dependent on your systems orientation, as shown below:
+West = + 
+East = - 
+South = + 
+North = -
+
+The controller type for this specific system is a PD system. (integral gain is excluded as system is balanced at its target angle of 0 degrees). Change "Response time" and "Transient behaviour" until you achieved desired results based on the graph "Root locus editor for Looptransfer_C" and "Step response" graph.
 
 Step eight: Extract the PD vales from step seven, open "...\saves\MYSSP I2-b\computercraft\computer\2", open "MYSSPdrone.lua" and copy your PD values into "MYSSPdrone.lua". This can be done by modifying your 𝐾𝑝, 𝐾𝑖 and 𝐾𝑑 in line 14 to 16 of "MYSSPdrone.lua". You can now go back into Minecraft, and type "MYSSPdrone" into computer 2. If necessary, you can type "SystemOutputTest" into computer 1 to record the system behaviour.
 
