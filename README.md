@@ -1,5 +1,6 @@
 # README
 Below is the description of what each program does, including the steps that I used to analyse the system and produce results.
+The game version used is 1.21.1 with Neoforge as my mod loader, you need Modrinth installed to install the world file.
 
 # MYSSPdrone.lua
 This contains the PID controller loop, edit only Kp Kd Ki values for the system. For the peripherals, rename them to be exactly the peripheral names of the components used. eg, "Create_RotationalSpeedController_0"
