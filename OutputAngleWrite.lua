@@ -27,7 +27,7 @@ break
 else
 
 local pitch, roll = table.unpack(gimbal.getAngles())
-file.writeLine(roll)
+file.writeLine(pitch)
 sleep(0)
 
 end
