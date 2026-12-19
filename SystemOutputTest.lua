@@ -21,7 +21,7 @@ redstone.setAnalogOutput("right", 15)
 for i = 1, 400, 1 do
 
 local pitch, roll = table.unpack(gimbal.getAngles())
-file.writeLine(roll)
+file.writeLine(pitch)
 print(i)
 sleep(0)
 
