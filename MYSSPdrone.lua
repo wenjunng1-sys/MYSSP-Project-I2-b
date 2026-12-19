@@ -24,6 +24,7 @@ while true do
 	--East need to enable the pitch sign change code. 
 	--south doesnt need any correction
 	--North need to enable the roll sign change code.
+ --However, if using the provided Minecraft world file, you will not need any correction.
 	
  local reference = 0
  
